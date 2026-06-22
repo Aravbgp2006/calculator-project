@@ -98,7 +98,9 @@ B.Tech CSE Student | Web Developer | Frontend Developer
 GitHub: https://github.com/Aravbgp2006
 
 ---
+## 🚀 Live Demo
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://aravbgp2006.github.io/calculator-project/)
 <p align="center">
 ⭐ If you found this project useful, don't forget to star this repository.
 </p>
